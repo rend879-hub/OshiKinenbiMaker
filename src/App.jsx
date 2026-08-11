@@ -2,7 +2,7 @@ import React, { useState, useMemo, useEffect } from "react";
 
 /* ───────────────────────────────────────────
    推し記念日メーカー β版
-   生誕祭・周年企画の企画ページを自分で作れるセルフキット
+   生誕祭・周年企画の告知文、参加方法、Googleフォーム質問例、企画ページをまとめて作れるセルフキット
 ─────────────────────────────────────────── */
 
 const STORAGE_KEY = "oshi-kinenbi-maker-v1";
@@ -902,7 +902,7 @@ export default function App() {
   const Plans = () => (
     <div>
       <p style={{ fontSize: 13, color: "#6B6472", margin: "4px 2px 16px", lineHeight: 1.8 }}>
-        推し記念日メーカーは、生誕祭・周年企画の企画ページを自分で作れる<b>セルフキット</b>です。
+        推し記念日メーカーは、生誕祭・周年企画の告知文、参加方法、Googleフォーム質問例、企画ページをまとめて作れる<b>セルフキット</b>です。
         現在はベータ版として公開中のため、すべての機能を無料でお試しいただけます。
       </p>
       {PLANS.map((p) => (
@@ -952,7 +952,7 @@ export default function App() {
           推し記念日<span style={{ color: c.oshi }}>メーカー</span>
           <span style={{ fontFamily: "inherit", fontSize: 11, fontWeight: 900, letterSpacing: 1, color: "#fff", background: c.oshi, borderRadius: 999, padding: "3px 10px", verticalAlign: "middle" }}>BETA</span>
         </h1>
-        <p style={{ fontSize: 13, margin: 0, color: "#6B6472", fontWeight: 500 }}>生誕祭・周年企画の「企画ページ」を、自分で作れるセルフキット🎂</p>
+        <p style={{ fontSize: 13, margin: 0, color: "#6B6472", fontWeight: 500 }}>生誕祭・周年企画の告知文、参加方法、Googleフォーム質問例、企画ページをまとめて作れるセルフキット🎂</p>
         <p style={{ fontSize: 11, margin: "6px 0 0", color: "#9A93A2", fontWeight: 700 }}>現在ベータ版として無料公開中です。予告なく機能・仕様が変更となる場合があります。</p>
         <div style={{ marginTop: 8, fontSize: 10.5, color: "#9A93A2", fontWeight: 700, height: 14 }}>
           {saveState === "saved" ? "✓ 入力を自動保存しました" : "入力内容はこの端末に自動保存されます"}
