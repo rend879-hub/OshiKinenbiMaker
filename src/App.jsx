@@ -1193,9 +1193,12 @@ export default function App() {
         </div>
       )}
 
-      <footer style={{ textAlign: "center", marginTop: 40, fontSize: 11, color: "#9A93A2", fontWeight: 500, lineHeight: 2 }}>
+      <footer style={{ textAlign: "center", marginTop: 40, padding: "0 24px", fontSize: 11, color: "#9A93A2", fontWeight: 500, lineHeight: 2 }}>
         推し記念日メーカー β版<br />
         すべての文面は内容を確認・編集のうえご利用ください
+        <p style={{ maxWidth: 440, margin: "10px auto 0", fontSize: 10, lineHeight: 1.8 }}>
+          【免責事項】本サービスは現在ベータ版として提供しており、予告なく内容の変更・機能の追加削除・提供の停止を行う場合があります。本サービスの利用により生じたいかなる損害についても、運営者は責任を負いかねます。入力データは端末（ブラウザ）内にのみ保存され、端末の変更やストレージのクリア等により消失する場合があります。あらかじめご了承のうえご利用ください。
+        </p>
       </footer>
     </div>
   );
