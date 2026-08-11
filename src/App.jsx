@@ -1,7 +1,7 @@
 import React, { useState, useMemo, useEffect } from "react";
 
 /* ───────────────────────────────────────────
-   推し記念日メーカー v1.0 (MVP)
+   推し記念日メーカー β版
    生誕祭・周年企画の企画ページを自分で作れるセルフキット
 ─────────────────────────────────────────── */
 
@@ -88,7 +88,7 @@ const PLANS = [
   },
 ];
 
-/* タブ → プラン対応（MVPでは全機能開放） */
+/* タブ → プラン対応（ベータ版では全機能開放） */
 const TAB_PLAN = {
   title: "FREE", kokuchi: "FREE", gaiyo: "FREE", sanka: "FREE", lp: "FREE",
   notes: "PRO", msg: "PRO", gform: "PRO", cd: "PRO", nepuri: "PRO", shushi: "PRO",
@@ -903,7 +903,7 @@ export default function App() {
     <div>
       <p style={{ fontSize: 13, color: "#6B6472", margin: "4px 2px 16px", lineHeight: 1.8 }}>
         推し記念日メーカーは、生誕祭・周年企画の企画ページを自分で作れる<b>セルフキット</b>です。
-        現在はMVP（先行公開）版のため、すべての機能を無料でお試しいただけます。
+        現在はベータ版として公開中のため、すべての機能を無料でお試しいただけます。
       </p>
       {PLANS.map((p) => (
         <div key={p.id} style={{ ...S.card, border: p.id === "pro" ? `2px solid ${c.oshi}` : S.card.border, position: "relative" }}>
@@ -948,10 +948,12 @@ export default function App() {
       {/* ヘッダー */}
       <header style={{ textAlign: "center", padding: "34px 16px 18px" }}>
         <div style={{ fontSize: 11, letterSpacing: 5, fontWeight: 700, color: c.oshi }}>OSHI ANNIVERSARY MAKER</div>
-        <h1 style={{ fontFamily: "'Dela Gothic One', sans-serif", fontSize: 30, margin: "8px 0 4px", fontWeight: 400, color: "#3A3340" }}>
+        <h1 style={{ fontFamily: "'Dela Gothic One', sans-serif", fontSize: 30, margin: "8px 0 4px", fontWeight: 400, color: "#3A3340", display: "flex", alignItems: "center", justifyContent: "center", gap: 8 }}>
           推し記念日<span style={{ color: c.oshi }}>メーカー</span>
+          <span style={{ fontFamily: "inherit", fontSize: 11, fontWeight: 900, letterSpacing: 1, color: "#fff", background: c.oshi, borderRadius: 999, padding: "3px 10px", verticalAlign: "middle" }}>BETA</span>
         </h1>
         <p style={{ fontSize: 13, margin: 0, color: "#6B6472", fontWeight: 500 }}>生誕祭・周年企画の「企画ページ」を、自分で作れるセルフキット🎂</p>
+        <p style={{ fontSize: 11, margin: "6px 0 0", color: "#9A93A2", fontWeight: 700 }}>現在ベータ版として無料公開中です。予告なく機能・仕様が変更となる場合があります。</p>
         <div style={{ marginTop: 8, fontSize: 10.5, color: "#9A93A2", fontWeight: 700, height: 14 }}>
           {saveState === "saved" ? "✓ 入力を自動保存しました" : "入力内容はこの端末に自動保存されます"}
         </div>
@@ -1104,7 +1106,7 @@ export default function App() {
             ))}
           </div>
           <p style={{ fontSize: 11, color: "#9A93A2", margin: "0 2px 12px" }}>
-            MVP版のため、Pro機能もすべて無料で開放中です。
+            ベータ版のため、Pro機能もすべて無料で開放中です。
           </p>
 
           {activeTab === "title" && (
@@ -1154,7 +1156,7 @@ export default function App() {
                 企画ページの完成イメージです。スクショして告知画像の下書きにも使えます📸
               </p>
 
-              {/* HTML書き出し（Complete版予定機能・MVPでは開放中） */}
+              {/* HTML書き出し（Complete版予定機能・ベータ版では開放中） */}
               <div style={{ ...S.card, background: c.softer }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 6 }}>
                   <span style={{ fontSize: 13, fontWeight: 900, color: c.deep }}>企画ページをHTMLで書き出す</span>
@@ -1162,7 +1164,7 @@ export default function App() {
                 </div>
                 <p style={{ fontSize: 12, color: "#6B6472", margin: "0 0 12px", lineHeight: 1.8 }}>
                   このページを単体のHTMLファイルとして保存できます。そのままブラウザで開けて、共有・アップロードにも使えます。
-                  Complete版の予定機能ですが、MVP版では試験開放中です。
+                  Complete版の予定機能ですが、ベータ版では試験開放中です。
                 </p>
                 <button
                   onClick={exportHtml}
@@ -1192,7 +1194,7 @@ export default function App() {
       )}
 
       <footer style={{ textAlign: "center", marginTop: 40, fontSize: 11, color: "#9A93A2", fontWeight: 500, lineHeight: 2 }}>
-        推し記念日メーカー v1.0 (MVP)<br />
+        推し記念日メーカー β版<br />
         すべての文面は内容を確認・編集のうえご利用ください
       </footer>
     </div>
